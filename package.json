@@ -1,0 +1,25 @@
+{
+  "name": "crud-clientes",
+  "version": "1.0.0",
+  "description": "CRUD completo de clientes com React e json-server",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "server": "json-server --watch db.json --port 3001"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@vitejs/plugin-react": "^4.2.0",
+    "json-server": "^0.17.4",
+    "typescript": "^5.2.2",
+    "vite": "^5.0.0"
+  }
+}
+

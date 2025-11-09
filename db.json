@@ -1,0 +1,18 @@
+{
+  "clientes": [
+    {
+      "nomeCompleto": "RYAN ALEXANDRE DA COSTA",
+      "cpf": "11399393944",
+      "dataNascimento": "5415-06-05",
+      "email": "ryan.alexandree@gmail.com",
+      "telefone": "54564564654654",
+      "logradouro": "Rua Prudente De Morais",
+      "numero": "197",
+      "complemento": "",
+      "bairro": "Centro",
+      "cidade": "Douradina",
+      "estado": "PR",
+      "id": 1
+    }
+  ]
+}
